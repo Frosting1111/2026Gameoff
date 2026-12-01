@@ -1,0 +1,7770 @@
+{
+  "items": [
+    {
+      "id": "P01",
+      "name": "小收音机",
+      "sourcePages": {
+        "props": 2
+      },
+      "action": "retained and corrected",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 23,
+      "model": "Assets/TripoModels/Corrected/Meshes/P01_小收音机.fbx",
+      "validationModelScale": 1,
+      "usage": "初始诊室、全部换关连接区",
+      "notes": "建议尺寸。电源旋钮独立网格，轴心在旋钮中心。各连接区共用一套模型。",
+      "source": "Assets/TripoModels/ab575c4c-6938-4b64-a1ca-3f4320e6f9d9/ab575c4c-6938-4b64-a1ca-3f4320e6f9d9.fbx",
+      "keepAppearance": true,
+      "size": [
+        0.28,
+        0.1,
+        0.18
+      ]
+    },
+    {
+      "aperture": [
+        1.2,
+        2.2
+      ],
+      "mirrorKind": "crossWorld",
+      "motion": "free",
+      "id": "P02",
+      "name": "手提跨界立镜",
+      "sourcePages": {
+        "props": 3
+      },
+      "action": "rebuilt",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 15,
+      "model": "Assets/TripoModels/Corrected/Meshes/P02_手提跨界立镜.fbx",
+      "validationModelScale": 1,
+      "usage": "3-01、3-04、3-06、3-09、5-02、5-03",
+      "notes": "净口沿用方案。外框约 1.34 × 0.45 × 2.40 m，为建议值。镜面与银背分材质。",
+      "source": "Assets/TripoModels/8f8dbd24-54c1-465a-b583-5b9e21bc1e77/8f8dbd24-54c1-465a-b583-5b9e21bc1e77.fbx",
+      "keepAppearance": false,
+      "size": [
+        1.34,
+        0.45,
+        2.4
+      ]
+    },
+    {
+      "aperture": [
+        1.2,
+        2.2
+      ],
+      "mirrorKind": "crossWorld",
+      "motion": "hinge",
+      "id": "P03",
+      "name": "中轴翻转镜",
+      "sourcePages": {
+        "props": 4
+      },
+      "action": "rebuilt",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 19,
+      "model": "Assets/TripoModels/Corrected/Meshes/P03_中轴翻转镜.fbx",
+      "validationModelScale": 1,
+      "usage": "3-03、3-05、3-09",
+      "notes": "镜框单独绕竖轴旋转。底架建议宽 1.45 m，旋转半径按关卡净空校对。",
+      "source": "Assets/TripoModels/39eb0f29-bea0-496e-a152-36584629023d/39eb0f29-bea0-496e-a152-36584629023d.fbx",
+      "keepAppearance": false,
+      "size": [
+        1.45,
+        0.45,
+        2.6
+      ]
+    },
+    {
+      "aperture": [
+        1.2,
+        2.2
+      ],
+      "mirrorKind": "crossWorld",
+      "motion": "rail",
+      "id": "P04",
+      "name": "横移镜与滑座",
+      "sourcePages": {
+        "props": 5
+      },
+      "action": "rebuilt",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 18,
+      "model": "Assets/TripoModels/Corrected/Meshes/P04_横移镜与滑座.fbx",
+      "validationModelScale": 1,
+      "usage": "3-02、3-07、4-07、5-08",
+      "notes": "轨道按场景延长，三视图只画镜座与一小段装配轨。普通镜可替换薄框镜片。",
+      "source": "Assets/TripoModels/a9013258-6099-41d7-af0b-1cc08b7416a2/a9013258-6099-41d7-af0b-1cc08b7416a2.fbx",
+      "keepAppearance": false,
+      "size": [
+        2.6,
+        0.45,
+        2.4
+      ]
+    },
+    {
+      "aperture": [
+        1.2,
+        2.2
+      ],
+      "mirrorKind": "crossWorld",
+      "motion": "rail",
+      "id": "P05",
+      "name": "升降镜与导向架",
+      "sourcePages": {
+        "props": 6
+      },
+      "action": "rebuilt",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 17,
+      "model": "Assets/TripoModels/Corrected/Meshes/P05_升降镜与导向架.fbx",
+      "validationModelScale": 1,
+      "usage": "3-08、3-09",
+      "notes": "支架总高建议 5.1 m，净行程 2.4 m。带封闭背壳，侧板内嵌导轨，上端留滑块净空。",
+      "source": "Assets/TripoModels/c85a54ab-1a1d-4043-8cd2-53caaa036152/c85a54ab-1a1d-4043-8cd2-53caaa036152.fbx",
+      "keepAppearance": false,
+      "size": [
+        1.7,
+        0.45,
+        5.1
+      ]
+    },
+    {
+      "aperture": [
+        1.13,
+        2.13
+      ],
+      "mirrorKind": "ordinary",
+      "motion": "free",
+      "id": "P06",
+      "name": "薄框普通镜面板",
+      "sourcePages": {
+        "props": 7
+      },
+      "action": "rebuilt",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 7,
+      "model": "Assets/TripoModels/Corrected/Meshes/P06_薄框普通镜面板.fbx",
+      "validationModelScale": 1,
+      "usage": "4-07、5-06、5-08、5-09",
+      "notes": "建议外形尺寸。普通反射镜采用薄框，与跨界厚框镜保持外形区分。",
+      "source": "Assets/TripoModels/533c16a4-2268-4857-ab76-1d06cd5d904f/533c16a4-2268-4857-ab76-1d06cd5d904f.fbx",
+      "keepAppearance": false,
+      "size": [
+        1.2,
+        0.045,
+        2.2
+      ]
+    },
+    {
+      "id": "P07",
+      "name": "实心遮挡板",
+      "sourcePages": {
+        "props": 8
+      },
+      "action": "retained and corrected",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 4,
+      "model": "Assets/TripoModels/Corrected/Meshes/P07_实心遮挡板.fbx",
+      "validationModelScale": 1,
+      "usage": "4-05",
+      "notes": "宽高沿用关卡，厚度为建议值。握点跨度 0.60 m，板面完整遮光。",
+      "source": "Assets/TripoModels/dc8c0b5d-ce0d-4b2f-b574-6fdca1e693b5/dc8c0b5d-ce0d-4b2f-b574-6fdca1e693b5.fbx",
+      "keepAppearance": true,
+      "size": [
+        3.0,
+        0.08,
+        2.5
+      ]
+    },
+    {
+      "hole": [
+        0.35,
+        0.35
+      ],
+      "holeCenterHeight": 1.6,
+      "id": "P08",
+      "name": "方孔观察框",
+      "sourcePages": {
+        "props": 9
+      },
+      "action": "new",
+      "reason": "missing",
+      "route": [],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 7,
+      "model": "Assets/TripoModels/Corrected/Meshes/P08_方孔观察框.fbx",
+      "validationModelScale": 1,
+      "usage": "4-08、4-09",
+      "notes": "通孔 0.35 × 0.35 m，横向居中。按眼高与握位校准孔位，建议孔中心距板底 1.60 m。",
+      "source": "",
+      "keepAppearance": false,
+      "size": [
+        3.0,
+        0.08,
+        2.5
+      ]
+    },
+    {
+      "id": "P09",
+      "name": "落地隐私屏风",
+      "sourcePages": {
+        "props": 10
+      },
+      "action": "retained and corrected",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 9,
+      "model": "Assets/TripoModels/Corrected/Meshes/P09_落地隐私屏风.fbx",
+      "validationModelScale": 1,
+      "usage": "4-03 及观察区陈设",
+      "notes": "建议尺寸。可推版本保留脚轮，固定版本复用板面与支架。",
+      "source": "Assets/TripoModels/21655c09-5c2f-464a-85cf-b3c7a2d02459/21655c09-5c2f-464a-85cf-b3c7a2d02459.fbx",
+      "keepAppearance": true,
+      "size": [
+        1.6,
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "id": "P10",
+      "name": "滑动遮光板",
+      "sourcePages": {
+        "props": 11
+      },
+      "action": "retained and corrected",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 6,
+      "model": "Assets/TripoModels/Corrected/Meshes/P10_滑动遮光板.fbx",
+      "validationModelScale": 1,
+      "usage": "4-04、4-06、5-04、5-05、5-06",
+      "notes": "建议尺寸，按实际窗洞调整。双叶遮光板由单片复制组成。",
+      "source": "Assets/TripoModels/455a3c9c-e498-45e0-a18a-21710228229f/455a3c9c-e498-45e0-a18a-21710228229f.fbx",
+      "keepAppearance": true,
+      "size": [
+        3.0,
+        0.07,
+        2.6
+      ]
+    },
+    {
+      "id": "P11",
+      "name": "灰色通行长凳",
+      "sourcePages": {
+        "props": 12
+      },
+      "action": "retained and corrected",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 4,
+      "model": "Assets/TripoModels/Corrected/Meshes/P11_灰色通行长凳.fbx",
+      "validationModelScale": 1,
+      "usage": "4-03、4-09",
+      "notes": "沿用关卡尺寸。正视为长边，支腿靠近两端，过低缝时检查整体碰撞。",
+      "source": "Assets/TripoModels/a749debc-aabc-472f-ade2-751b4e3929f9/a749debc-aabc-472f-ade2-751b4e3929f9.fbx",
+      "keepAppearance": true,
+      "size": [
+        4.2,
+        1.2,
+        0.35
+      ]
+    },
+    {
+      "stepHeight": 0.2,
+      "stepDepth": 0.3,
+      "steps": 3,
+      "id": "P12",
+      "name": "三阶台阶样品",
+      "sourcePages": {
+        "props": 13
+      },
+      "action": "retained and corrected",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 9,
+      "model": "Assets/TripoModels/Corrected/Meshes/P12_三阶台阶样品.fbx",
+      "validationModelScale": 1,
+      "usage": "1-02、1-09",
+      "notes": "沿用关卡尺寸。每级高 0.20 m、深 0.30 m。放大四倍后总高 2.40 m。",
+      "source": "Assets/TripoModels/4fae6bb6-4712-4328-b9c6-9ce885224e22/4fae6bb6-4712-4328-b9c6-9ce885224e22.fbx",
+      "keepAppearance": true,
+      "size": [
+        0.7,
+        0.9,
+        0.6
+      ]
+    },
+    {
+      "stepHeight": 0.3,
+      "stepDepth": 0.6,
+      "steps": 4,
+      "id": "P13",
+      "name": "四阶长凳样品",
+      "sourcePages": {
+        "props": 14
+      },
+      "action": "retained and corrected",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 11,
+      "model": "Assets/TripoModels/Corrected/Meshes/P13_四阶长凳样品.fbx",
+      "validationModelScale": 1,
+      "usage": "1-05",
+      "notes": "沿用关卡尺寸。每级高 0.30 m、深 0.60 m。长轴对应台阶前后方向。",
+      "source": "Assets/TripoModels/30e8c3ce-c618-467b-84f8-7a44a0c6c9b3/30e8c3ce-c618-467b-84f8-7a44a0c6c9b3.fbx",
+      "keepAppearance": true,
+      "size": [
+        1.2,
+        2.4,
+        1.2
+      ]
+    },
+    {
+      "width": 0.37666666666666665,
+      "entryHeight": 0.6,
+      "exitHeight": 0.25,
+      "rise": 1.05,
+      "slopeDegrees": 30.6461285988376,
+      "id": "P14",
+      "name": "坡道剖面柜",
+      "sourcePages": {
+        "props": 15
+      },
+      "action": "rebuilt",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [
+        {
+          "position": [
+            -0.75,
+            -0.3766666666666666,
+            0.025
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.28833332657814026,
+            -0.3766666650772095,
+            0.02500000037252903
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.25949999690055847,
+            -0.3766666650772095,
+            0.042083337903022766
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.2306666523218155,
+            -0.3766666650772095,
+            0.05916667729616165
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.2018333375453949,
+            -0.3766666650772095,
+            0.07624999433755875
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.1730000078678131,
+            -0.3766666650772095,
+            0.09333333373069763
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.14416667819023132,
+            -0.3766666650772095,
+            0.11041666567325592
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.11533331871032715,
+            -0.3766666650772095,
+            0.1275000125169754
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.08649998903274536,
+            -0.3766666650772095,
+            0.1445833444595337
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.057666681706905365,
+            -0.3766666650772095,
+            0.1616666615009308
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.028833329677581787,
+            -0.3766666650772095,
+            0.17875000834465027
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.0,
+            -0.3766666650772095,
+            0.19583334028720856
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.028833329677581787,
+            -0.3766666650772095,
+            0.21291667222976685
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.057666681706905365,
+            -0.3766666650772095,
+            0.23000001907348633
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.08649998903274536,
+            -0.3766666650772095,
+            0.24708333611488342
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.11533331871032715,
+            -0.3766666650772095,
+            0.2641666531562805
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.14416667819023132,
+            -0.3766666650772095,
+            0.28125
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.1730000078678131,
+            -0.3766666650772095,
+            0.2983333468437195
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.2018333375453949,
+            -0.3766666650772095,
+            0.3154166638851166
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.2306666523218155,
+            -0.3766666650772095,
+            0.33250001072883606
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.25949999690055847,
+            -0.3766666650772095,
+            0.34958332777023315
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.28833332657814026,
+            -0.3766666650772095,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.3071666657924652,
+            -0.3766666650772095,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.3259999752044678,
+            -0.3766666650772095,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.3448333144187927,
+            -0.3766666650772095,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.3636666536331177,
+            -0.3766666650772095,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.3824999928474426,
+            -0.3766666650772095,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.4013333320617676,
+            -0.3766666650772095,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.42016667127609253,
+            -0.3766666650772095,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.4389999806880951,
+            -0.3766666650772095,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.45783331990242004,
+            -0.3766666650772095,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.476666659116745,
+            -0.3766666650772095,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.476666659116745,
+            -0.33899998664855957,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.4766666293144226,
+            -0.30133333802223206,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.476666659116745,
+            -0.26366665959358215,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.476666659116745,
+            -0.22600001096725464,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.476666659116745,
+            -0.18833333253860474,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.476666659116745,
+            -0.15066665410995483,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.476666659116745,
+            -0.11300000548362732,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.4766666293144226,
+            -0.07533332705497742,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.476666659116745,
+            -0.037666674703359604,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.476666659116745,
+            0.0,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.45783331990242004,
+            0.0,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.4389999806880951,
+            0.0,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.42016667127609253,
+            0.0,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.4013333320617676,
+            0.0,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.3824999928474426,
+            0.0,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.3636666536331177,
+            0.0,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.3448333144187927,
+            0.0,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.3259999752044678,
+            0.0,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.3071666657924652,
+            0.0,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.28833332657814026,
+            0.0,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.28833332657814026,
+            0.0,
+            0.36666667461395264
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.25949999690055847,
+            0.0,
+            0.38374999165534973
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.2306666523218155,
+            0.0,
+            0.4008333683013916
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.2018333375453949,
+            0.0,
+            0.4179166555404663
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.1730000078678131,
+            0.0,
+            0.4350000023841858
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.14416667819023132,
+            0.0,
+            0.4520833492279053
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.11533331871032715,
+            0.0,
+            0.46916666626930237
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.08649998903274536,
+            0.0,
+            0.48625001311302185
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.057666681706905365,
+            0.0,
+            0.503333330154419
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.028833329677581787,
+            0.0,
+            0.5204166769981384
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.0,
+            0.0,
+            0.5375000238418579
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.028833329677581787,
+            0.0,
+            0.5545833110809326
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.057666681706905365,
+            0.0,
+            0.5716666579246521
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.08649998903274536,
+            0.0,
+            0.5887500047683716
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.11533331871032715,
+            0.0,
+            0.6058332920074463
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.14416667819023132,
+            0.0,
+            0.6229166984558105
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.1730000078678131,
+            0.0,
+            0.6399999856948853
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.2018333375453949,
+            0.0,
+            0.6570833325386047
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.2306666523218155,
+            0.0,
+            0.6741666793823242
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.25949999690055847,
+            0.0,
+            0.6912499666213989
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.28833332657814026,
+            0.0,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.3071666657924652,
+            0.0,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.3259999752044678,
+            0.0,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.3448333144187927,
+            0.0,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.3636666536331177,
+            0.0,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.3824999928474426,
+            0.0,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.4013333320617676,
+            0.0,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.42016667127609253,
+            0.0,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.4389999806880951,
+            0.0,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.45783331990242004,
+            0.0,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.476666659116745,
+            0.0,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.476666659116745,
+            0.037666674703359604,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.4766666293144226,
+            0.07533332705497742,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.476666659116745,
+            0.11300000548362732,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.476666659116745,
+            0.15066665410995483,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.476666659116745,
+            0.18833333253860474,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.476666659116745,
+            0.22600001096725464,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.476666659116745,
+            0.26366665959358215,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.4766666293144226,
+            0.30133333802223206,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.476666659116745,
+            0.33899998664855957,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.476666659116745,
+            0.3766666650772095,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.45783331990242004,
+            0.3766666650772095,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.4389999806880951,
+            0.3766666650772095,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.42016667127609253,
+            0.3766666650772095,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.4013333320617676,
+            0.3766666650772095,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.3824999928474426,
+            0.3766666650772095,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.3636666536331177,
+            0.3766666650772095,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.3448333144187927,
+            0.3766666650772095,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.3259999752044678,
+            0.3766666650772095,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.3071666657924652,
+            0.3766666650772095,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.28833332657814026,
+            0.3766666650772095,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.28833332657814026,
+            0.3766666650772095,
+            0.7083333134651184
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.25949999690055847,
+            0.3766666650772095,
+            0.7254166603088379
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.2306666523218155,
+            0.3766666650772095,
+            0.7425000071525574
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.2018333375453949,
+            0.3766666650772095,
+            0.7595832943916321
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.1730000078678131,
+            0.3766666650772095,
+            0.7766666412353516
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.14416667819023132,
+            0.3766666650772095,
+            0.793749988079071
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.11533331871032715,
+            0.3766666650772095,
+            0.8108333349227905
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.08649998903274536,
+            0.3766666650772095,
+            0.8279166221618652
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.057666681706905365,
+            0.3766666650772095,
+            0.8449999690055847
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            -0.028833329677581787,
+            0.3766666650772095,
+            0.8620833158493042
+          ],
+          "bodyScale": 1
+        },
+        {
+          "position": [
+            0.0,
+            0.3766666650772095,
+            0.8791666030883789
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.028833329677581787,
+            0.3766666650772095,
+            0.8962500095367432
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.057666681706905365,
+            0.3766666650772095,
+            0.9133332967758179
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.08649998903274536,
+            0.3766666650772095,
+            0.9304166436195374
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.11533331871032715,
+            0.3766666650772095,
+            0.9474999904632568
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.14416667819023132,
+            0.3766666650772095,
+            0.9645832777023315
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.1730000078678131,
+            0.3766666650772095,
+            0.981666624546051
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.2018333375453949,
+            0.3766666650772095,
+            0.9987499713897705
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.2306666523218155,
+            0.3766666650772095,
+            1.0158332586288452
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.25949999690055847,
+            0.3766666650772095,
+            1.0329166650772095
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.28833332657814026,
+            0.3766666650772095,
+            1.0499999523162842
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.75,
+            0.3766666666666667,
+            1.05
+          ],
+          "bodyScale": 0.25
+        }
+      ],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 26,
+      "model": "Assets/TripoModels/Corrected/Meshes/P14_坡道剖面柜.fbx",
+      "validationModelScale": 4,
+      "usage": "1-03",
+      "notes": "沿用关卡尺寸。内部路线升至 1.05 m。观察面用于展示路径，壳体与坡道分件。",
+      "source": "Assets/TripoModels/f4fcb60d-9067-45a7-b2e9-a9d7204bfb13/f4fcb60d-9067-45a7-b2e9-a9d7204bfb13.fbx",
+      "keepAppearance": false,
+      "size": [
+        1.4,
+        1.2,
+        1.4
+      ]
+    },
+    {
+      "width": 0.3433333333333333,
+      "entryHeight": 0.6,
+      "exitHeight": 0.25,
+      "rise": 1.2,
+      "slopeDegrees": 27.785007607452172,
+      "id": "P15",
+      "name": "窄高坡道运输柜",
+      "sourcePages": {
+        "props": 16
+      },
+      "action": "rebuilt",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [
+        {
+          "position": [
+            -0.8,
+            -0.3433333333333334,
+            0.025
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.37166666984558105,
+            -0.34333333373069763,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3345000147819519,
+            -0.34333333373069763,
+            0.044583335518836975
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.297333300113678,
+            -0.34333333373069763,
+            0.06416667252779007
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.2601667046546936,
+            -0.34333333373069763,
+            0.08374998718500137
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.22299998998641968,
+            -0.34333333373069763,
+            0.10333333164453506
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.18583333492279053,
+            -0.34333333373069763,
+            0.12291666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.14866667985916138,
+            -0.34333333373069763,
+            0.14249999821186066
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.11149999499320984,
+            -0.34333333373069763,
+            0.16208334267139435
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.07433333992958069,
+            -0.34333333373069763,
+            0.18166665732860565
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.03716668486595154,
+            -0.34333333373069763,
+            0.20124998688697815
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            -0.34333333373069763,
+            0.22083333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.03716668486595154,
+            -0.34333333373069763,
+            0.24041667580604553
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.07433333992958069,
+            -0.34333333373069763,
+            0.25999999046325684
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.11149999499320984,
+            -0.34333333373069763,
+            0.27958330512046814
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.14866667985916138,
+            -0.34333333373069763,
+            0.29916664958000183
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.18583333492279053,
+            -0.34333333373069763,
+            0.3187499940395355
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.22299998998641968,
+            -0.34333333373069763,
+            0.3383333384990692
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.2601667046546936,
+            -0.34333333373069763,
+            0.3579166531562805
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.297333300113678,
+            -0.34333333373069763,
+            0.3774999678134918
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3345000147819519,
+            -0.34333333373069763,
+            0.3970833122730255
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.37166666984558105,
+            -0.34333333373069763,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.38883334398269653,
+            -0.34333333373069763,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4059999883174896,
+            -0.34333333373069763,
+            0.4166666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4231666922569275,
+            -0.34333333373069763,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4403333365917206,
+            -0.34333333373069763,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.45750001072883606,
+            -0.34333333373069763,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4746667146682739,
+            -0.34333333373069763,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.49183332920074463,
+            -0.34333333373069763,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5090000033378601,
+            -0.34333333373069763,
+            0.4166666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5261666774749756,
+            -0.34333333373069763,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5433333516120911,
+            -0.34333333373069763,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5433333516120911,
+            -0.3089999854564667,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5433333516120911,
+            -0.2746666669845581,
+            0.4166666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5433333516120911,
+            -0.24033333361148834,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5433333516120911,
+            -0.20600001513957977,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5433333516120911,
+            -0.17166666686534882,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5433333516120911,
+            -0.13733331859111786,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5433333516120911,
+            -0.10300000756978989,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5433333516120911,
+            -0.06866665929555893,
+            0.4166666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5433333516120911,
+            -0.03433334082365036,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5433333516120911,
+            0.0,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5261666774749756,
+            0.0,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5090000033378601,
+            0.0,
+            0.4166666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.49183332920074463,
+            0.0,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4746667146682739,
+            0.0,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.45750001072883606,
+            0.0,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4403333365917206,
+            0.0,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4231666922569275,
+            0.0,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4059999883174896,
+            0.0,
+            0.4166666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.38883334398269653,
+            0.0,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.37166666984558105,
+            0.0,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.37166666984558105,
+            0.0,
+            0.4166666567325592
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3345000147819519,
+            0.0,
+            0.4362500011920929
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.297333300113678,
+            0.0,
+            0.4558333158493042
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.2601667046546936,
+            0.0,
+            0.4754166305065155
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.22299998998641968,
+            0.0,
+            0.4950000047683716
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.18583333492279053,
+            0.0,
+            0.5145833492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.14866667985916138,
+            0.0,
+            0.534166693687439
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.11149999499320984,
+            0.0,
+            0.5537500381469727
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.07433333992958069,
+            0.0,
+            0.5733333230018616
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.03716668486595154,
+            0.0,
+            0.5929166674613953
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            0.0,
+            0.612500011920929
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.03716668486595154,
+            0.0,
+            0.6320833563804626
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.07433333992958069,
+            0.0,
+            0.6516666412353516
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.11149999499320984,
+            0.0,
+            0.6712499856948853
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.14866667985916138,
+            0.0,
+            0.690833330154419
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.18583333492279053,
+            0.0,
+            0.7104166746139526
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.22299998998641968,
+            0.0,
+            0.7300000190734863
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.2601667046546936,
+            0.0,
+            0.74958336353302
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.297333300113678,
+            0.0,
+            0.7691666483879089
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3345000147819519,
+            0.0,
+            0.7887499928474426
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.37166666984558105,
+            0.0,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.38883334398269653,
+            0.0,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4059999883174896,
+            0.0,
+            0.8083333969116211
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4231666922569275,
+            0.0,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4403333365917206,
+            0.0,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.45750001072883606,
+            0.0,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4746667146682739,
+            0.0,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.49183332920074463,
+            0.0,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5090000033378601,
+            0.0,
+            0.8083333969116211
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5261666774749756,
+            0.0,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5433333516120911,
+            0.0,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5433333516120911,
+            0.03433334082365036,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5433333516120911,
+            0.06866665929555893,
+            0.8083333969116211
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5433333516120911,
+            0.10300000756978989,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5433333516120911,
+            0.13733331859111786,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5433333516120911,
+            0.17166666686534882,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5433333516120911,
+            0.20600001513957977,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5433333516120911,
+            0.24033333361148834,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5433333516120911,
+            0.2746666669845581,
+            0.8083333969116211
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5433333516120911,
+            0.3089999854564667,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5433333516120911,
+            0.34333333373069763,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5261666774749756,
+            0.34333333373069763,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5090000033378601,
+            0.34333333373069763,
+            0.8083333969116211
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.49183332920074463,
+            0.34333333373069763,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4746667146682739,
+            0.34333333373069763,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.45750001072883606,
+            0.34333333373069763,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4403333365917206,
+            0.34333333373069763,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4231666922569275,
+            0.34333333373069763,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4059999883174896,
+            0.34333333373069763,
+            0.8083333969116211
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.38883334398269653,
+            0.34333333373069763,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.37166666984558105,
+            0.34333333373069763,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.37166666984558105,
+            0.34333333373069763,
+            0.8083333373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3345000147819519,
+            0.34333333373069763,
+            0.82791668176651
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.297333300113678,
+            0.34333333373069763,
+            0.8474999666213989
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.2601667046546936,
+            0.34333333373069763,
+            0.8670833110809326
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.22299998998641968,
+            0.34333333373069763,
+            0.8866667151451111
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.18583333492279053,
+            0.34333333373069763,
+            0.90625
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.14866667985916138,
+            0.34333333373069763,
+            0.9258333444595337
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.11149999499320984,
+            0.34333333373069763,
+            0.9454166889190674
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.07433333992958069,
+            0.34333333373069763,
+            0.9650000333786011
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.03716668486595154,
+            0.34333333373069763,
+            0.9845833778381348
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            0.34333333373069763,
+            1.0041667222976685
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.03716668486595154,
+            0.34333333373069763,
+            1.0237500667572021
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.07433333992958069,
+            0.34333333373069763,
+            1.0433332920074463
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.11149999499320984,
+            0.34333333373069763,
+            1.0629167556762695
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.14866667985916138,
+            0.34333333373069763,
+            1.0824999809265137
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.18583333492279053,
+            0.34333333373069763,
+            1.1020833253860474
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.22299998998641968,
+            0.34333333373069763,
+            1.121666669845581
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.2601667046546936,
+            0.34333333373069763,
+            1.1412501335144043
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.297333300113678,
+            0.34333333373069763,
+            1.1608333587646484
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3345000147819519,
+            0.34333333373069763,
+            1.1804167032241821
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.37166666984558105,
+            0.34333333373069763,
+            1.2000000476837158
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.8,
+            0.34333333333333327,
+            1.2
+          ],
+          "bodyScale": 0.25
+        }
+      ],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 26,
+      "model": "Assets/TripoModels/Corrected/Meshes/P15_窄高坡道运输柜.fbx",
+      "validationModelScale": 4,
+      "usage": "1-04",
+      "notes": "沿用关卡尺寸。内部路线升至 1.20 m，放大四倍后柜高 7.20 m。",
+      "source": "Assets/TripoModels/5e32df4a-ac4c-4a86-8173-852d86dbc778/5e32df4a-ac4c-4a86-8173-852d86dbc778.fbx",
+      "keepAppearance": false,
+      "size": [
+        1.5,
+        1.1,
+        1.8
+      ]
+    },
+    {
+      "clearWidth": 0.25,
+      "clearHeight": 0.275,
+      "routeDescription": "horizontal Z; rotate whole model 30 degrees for 1-07",
+      "id": "P16",
+      "name": "Z形中空通道模型",
+      "sourcePages": {
+        "props": 17
+      },
+      "action": "rebuilt",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [
+        {
+          "position": [
+            -0.800000011920929,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7789999842643738,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7579999566078186,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7369999885559082,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7160000205039978,
+            -0.20000001788139343,
+            0.02500000223517418
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6950000524520874,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6740000247955322,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.652999997138977,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6320000290870667,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6110000014305115,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5900000333786011,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5690000057220459,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5479999780654907,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5270000100135803,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5060000419616699,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.48500001430511475,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.46399998664855957,
+            -0.20000001788139343,
+            0.02500000223517418
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4429999887943268,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.421999990940094,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4010000228881836,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3799999952316284,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3799999952316284,
+            -0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.34200000762939453,
+            -0.17999999225139618,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.30399996042251587,
+            -0.15999998152256012,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.26600003242492676,
+            -0.14000000059604645,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.2279999852180481,
+            -0.12000001221895218,
+            0.02500000223517418
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.1899999976158142,
+            -0.10000000894069672,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.15200001001358032,
+            -0.07999999821186066,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.11399999260902405,
+            -0.0599999874830246,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.07600000500679016,
+            -0.040000006556510925,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.038000017404556274,
+            -0.02000001072883606,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            0.0,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.038000017404556274,
+            0.02000001072883606,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.07600000500679016,
+            0.040000006556510925,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.11399999260902405,
+            0.0599999874830246,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.15200001001358032,
+            0.07999999821186066,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.1899999976158142,
+            0.10000000894069672,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.2279999852180481,
+            0.12000001221895218,
+            0.02500000223517418
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.26600003242492676,
+            0.14000000059604645,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.30399996042251587,
+            0.15999998152256012,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.34200000762939453,
+            0.17999999225139618,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3799999952316284,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3799999952316284,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4010000228881836,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.421999990940094,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4429999887943268,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.46399998664855957,
+            0.20000001788139343,
+            0.02500000223517418
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.48500001430511475,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5060000419616699,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5270000100135803,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5479999780654907,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5690000057220459,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5900000333786011,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6110000014305115,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6320000290870667,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.652999997138977,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6740000247955322,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6950000524520874,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7160000205039978,
+            0.20000001788139343,
+            0.02500000223517418
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7369999885559082,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7579999566078186,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7789999842643738,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.800000011920929,
+            0.20000000298023224,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        }
+      ],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 22,
+      "model": "Assets/TripoModels/Corrected/Meshes/P16_Z形中空通道模型.fbx",
+      "validationModelScale": 4,
+      "usage": "1-07",
+      "notes": "沿用关卡尺寸。内部原本同标高，整体斜置后形成上升路线。顶视可用虚线提示内部走线。",
+      "source": "Assets/TripoModels/07c12c60-acbb-491c-92c7-1c8e0a434c51/07c12c60-acbb-491c-92c7-1c8e0a434c51.fbx",
+      "keepAppearance": false,
+      "size": [
+        1.6,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "width": 0.4766666666666666,
+      "entryHeight": 0.14,
+      "exitHeight": 0.125,
+      "rise": 0.6,
+      "slopeDegrees": 11.102953546906699,
+      "id": "P17",
+      "name": "低矮坡道屋模型",
+      "sourcePages": {
+        "props": 18
+      },
+      "action": "rebuilt",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [
+        {
+          "position": [
+            -1.05,
+            -0.4766666666666667,
+            0.025
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4883333444595337,
+            -0.476666659116745,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.43949997425079346,
+            -0.476666659116745,
+            0.03458333760499954
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.390666663646698,
+            -0.476666659116745,
+            0.04416666924953461
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.34183335304260254,
+            -0.4766666889190674,
+            0.053749993443489075
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.2930000424385071,
+            -0.4766666293144226,
+            0.06333333253860474
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.24416667222976685,
+            -0.476666659116745,
+            0.0729166716337204
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.1953333169221878,
+            -0.476666659116745,
+            0.08250000327825546
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.14649999141693115,
+            -0.476666659116745,
+            0.09208333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.0976666808128357,
+            -0.476666659116745,
+            0.10166666656732559
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.04883335530757904,
+            -0.4766666889190674,
+            0.11124999821186066
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            -0.476666659116745,
+            0.12083333730697632
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.04883335530757904,
+            -0.4766666889190674,
+            0.13041667640209198
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0976666808128357,
+            -0.476666659116745,
+            0.14000001549720764
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.14649999141693115,
+            -0.476666659116745,
+            0.1495833396911621
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.1953333169221878,
+            -0.476666659116745,
+            0.15916666388511658
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.24416667222976685,
+            -0.476666659116745,
+            0.16874998807907104
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.2930000424385071,
+            -0.4766666293144226,
+            0.1783333271741867
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.34183335304260254,
+            -0.4766666889190674,
+            0.18791666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.390666663646698,
+            -0.476666659116745,
+            0.19749999046325684
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.43949997425079346,
+            -0.476666659116745,
+            0.2070833295583725
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4883333444595337,
+            -0.476666659116745,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5121666789054871,
+            -0.476666659116745,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5360000133514404,
+            -0.4766666293144226,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5598333477973938,
+            -0.476666659116745,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5836666822433472,
+            -0.476666659116745,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6075000166893005,
+            -0.476666659116745,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6313333511352539,
+            -0.476666659116745,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6551666855812073,
+            -0.476666659116745,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6790000200271606,
+            -0.4766666293144226,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.702833354473114,
+            -0.476666659116745,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            -0.476666659116745,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            -0.42899999022483826,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            -0.3813333213329315,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            -0.3336666524410248,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            -0.28600001335144043,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            -0.2383333295583725,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            -0.19066664576530457,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            -0.14300000667572021,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            -0.09533332288265228,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            -0.047666676342487335,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.702833354473114,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6790000200271606,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6551666855812073,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6313333511352539,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6075000166893005,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5836666822433472,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5598333477973938,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5360000133514404,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5121666789054871,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4883333444595337,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4883333444595337,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.43949997425079346,
+            0.0,
+            0.22625000774860382
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.390666663646698,
+            0.0,
+            0.2358333319425583
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.34183335304260254,
+            0.0,
+            0.24541665613651276
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.2930000424385071,
+            0.0,
+            0.2549999952316284
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.24416667222976685,
+            0.0,
+            0.2645833194255829
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.1953333169221878,
+            0.0,
+            0.27416667342185974
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.14649999141693115,
+            0.0,
+            0.2837499976158142
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0976666808128357,
+            0.0,
+            0.29333335161209106
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.04883335530757904,
+            0.0,
+            0.30291664600372314
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            0.0,
+            0.3125
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.04883335530757904,
+            0.0,
+            0.32208335399627686
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.0976666808128357,
+            0.0,
+            0.3316666781902313
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.14649999141693115,
+            0.0,
+            0.3412500023841858
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.1953333169221878,
+            0.0,
+            0.35083332657814026
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.24416667222976685,
+            0.0,
+            0.3604166805744171
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.2930000424385071,
+            0.0,
+            0.3700000047683716
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.34183335304260254,
+            0.0,
+            0.37958332896232605
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.390666663646698,
+            0.0,
+            0.3891666531562805
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.43949997425079346,
+            0.0,
+            0.398749977350235
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4883333444595337,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5121666789054871,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5360000133514404,
+            0.0,
+            0.40833336114883423
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5598333477973938,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5836666822433472,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6075000166893005,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6313333511352539,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6551666855812073,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6790000200271606,
+            0.0,
+            0.40833336114883423
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.702833354473114,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7266666889190674,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7266666889190674,
+            0.047666676342487335,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7266666889190674,
+            0.09533332288265228,
+            0.40833336114883423
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7266666889190674,
+            0.14300000667572021,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7266666889190674,
+            0.19066664576530457,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7266666889190674,
+            0.2383333295583725,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7266666889190674,
+            0.28600001335144043,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7266666889190674,
+            0.3336666524410248,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7266666889190674,
+            0.3813333213329315,
+            0.40833336114883423
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7266666889190674,
+            0.42899999022483826,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7266666889190674,
+            0.476666659116745,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.702833354473114,
+            0.476666659116745,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6790000200271606,
+            0.4766666293144226,
+            0.40833336114883423
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6551666855812073,
+            0.476666659116745,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6313333511352539,
+            0.476666659116745,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6075000166893005,
+            0.476666659116745,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5836666822433472,
+            0.476666659116745,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5598333477973938,
+            0.476666659116745,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5360000133514404,
+            0.4766666293144226,
+            0.40833336114883423
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5121666789054871,
+            0.476666659116745,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4883333444595337,
+            0.476666659116745,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4883333444595337,
+            0.476666659116745,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.43949997425079346,
+            0.476666659116745,
+            0.4179166555404663
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.390666663646698,
+            0.476666659116745,
+            0.42750000953674316
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.34183335304260254,
+            0.4766666889190674,
+            0.43708330392837524
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.2930000424385071,
+            0.4766666293144226,
+            0.4466666877269745
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.24416667222976685,
+            0.476666659116745,
+            0.45625001192092896
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.1953333169221878,
+            0.476666659116745,
+            0.4658333361148834
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.14649999141693115,
+            0.476666659116745,
+            0.4754166603088379
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.0976666808128357,
+            0.476666659116745,
+            0.48500001430511475
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.04883335530757904,
+            0.4766666889190674,
+            0.4945833683013916
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            0.476666659116745,
+            0.5041666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.04883335530757904,
+            0.4766666889190674,
+            0.5137500166893005
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0976666808128357,
+            0.476666659116745,
+            0.5233333110809326
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.14649999141693115,
+            0.476666659116745,
+            0.5329166650772095
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.1953333169221878,
+            0.476666659116745,
+            0.5425000190734863
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.24416667222976685,
+            0.476666659116745,
+            0.5520833730697632
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.2930000424385071,
+            0.4766666293144226,
+            0.5616666674613953
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.34183335304260254,
+            0.4766666889190674,
+            0.5712500214576721
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.390666663646698,
+            0.476666659116745,
+            0.580833375453949
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.43949997425079346,
+            0.476666659116745,
+            0.590416669845581
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4883333444595337,
+            0.476666659116745,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5042222142219543,
+            0.476666659116745,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5201111435890198,
+            0.4766666889190674,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5360000133514404,
+            0.4766666293144226,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5518888831138611,
+            0.476666659116745,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5677778124809265,
+            0.476666659116745,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5836666822433472,
+            0.476666659116745,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5995556116104126,
+            0.4766666889190674,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6154444813728333,
+            0.4766666889190674,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6313333511352539,
+            0.476666659116745,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6472222208976746,
+            0.476666659116745,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6631110906600952,
+            0.476666659116745,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6790000200271606,
+            0.4766666293144226,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6948888897895813,
+            0.4766666889190674,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7107778191566467,
+            0.476666659116745,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.476666659116745,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.4448888897895813,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.4131111204624176,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.3813333213329315,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.3495555520057678,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.31777775287628174,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.28600001335144043,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.25422221422195435,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.22244442999362946,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.19066664576530457,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.15888887643814087,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.12711110711097717,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.09533332288265228,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.06355555355548859,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.03177777677774429,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7266666889190674,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6782222390174866,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6297777891159058,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.581333339214325,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5328888893127441,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.48444443941116333,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4360000193119049,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3875555396080017,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3391110897064209,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.2906666696071625,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.24222221970558167,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.19377776980400085,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.14533333480358124,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.09688888490200043,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.048444442451000214,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            0.0,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        }
+      ],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 24,
+      "model": "Assets/TripoModels/Corrected/Meshes/P17_低矮坡道屋模型.fbx",
+      "validationModelScale": 4,
+      "usage": "1-08 甲",
+      "notes": "对应四倍状态 8×6×3 m。顶平台高约 0.60 m，承托面应保留搭放另一模型的空间。",
+      "source": "Assets/TripoModels/e3c3de6a-8fc4-4e8c-a819-2e2c9d0d4aa9/e3c3de6a-8fc4-4e8c-a819-2e2c9d0d4aa9.fbx",
+      "keepAppearance": false,
+      "size": [
+        2.0,
+        1.5,
+        0.75
+      ]
+    },
+    {
+      "width": 0.9766666666666667,
+      "entryHeight": 0.6,
+      "exitHeight": 0.6,
+      "rise": 2.4,
+      "slopeDegrees": 21.826393109556058,
+      "id": "P18",
+      "name": "高身坡道屋模型",
+      "sourcePages": {
+        "props": 19
+      },
+      "action": "new",
+      "reason": "missing",
+      "route": [
+        {
+          "position": [
+            -2.05,
+            -0.9766666666666668,
+            0.025
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.9883333444595337,
+            -0.9766666889190674,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.8895000219345093,
+            -0.9766666889190674,
+            0.06458334624767303
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7906665802001953,
+            -0.9766666889190674,
+            0.10416668653488159
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6918333768844604,
+            -0.9766666889190674,
+            0.14374998211860657
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.593000054359436,
+            -0.9766666889190674,
+            0.18333332240581512
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.49416670203208923,
+            -0.9766666889190674,
+            0.22291666269302368
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.39533329010009766,
+            -0.9766666889190674,
+            0.26250001788139343
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.29649996757507324,
+            -0.9766666889190674,
+            0.3020833730697632
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.197666734457016,
+            -0.9766666889190674,
+            0.34166663885116577
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.0988333523273468,
+            -0.9766666889190674,
+            0.38124996423721313
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            -0.9766666889190674,
+            0.4208333194255829
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0988333523273468,
+            -0.9766666889190674,
+            0.46041667461395264
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.197666734457016,
+            -0.9766666889190674,
+            0.5
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.29649996757507324,
+            -0.9766666889190674,
+            0.5395833253860474
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.39533329010009766,
+            -0.9766666889190674,
+            0.5791666507720947
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.49416670203208923,
+            -0.9766666889190674,
+            0.6187500357627869
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.593000054359436,
+            -0.9766666889190674,
+            0.6583333611488342
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6918333768844604,
+            -0.9766666889190674,
+            0.6979166865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7906665802001953,
+            -0.9766666889190674,
+            0.7374999523162842
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.8895000219345093,
+            -0.9766666889190674,
+            0.7770833373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.9883333444595337,
+            -0.9766666889190674,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.037166714668274,
+            -0.9766666889190674,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.0859999656677246,
+            -0.9766666889190674,
+            0.8166667222976685
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.1348333358764648,
+            -0.9766666889190674,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.183666706085205,
+            -0.9766666889190674,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.2325000762939453,
+            -0.9766666889190674,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.281333327293396,
+            -0.9766666889190674,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.3301665782928467,
+            -0.9766666889190674,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.3790000677108765,
+            -0.9766666889190674,
+            0.8166667222976685
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4278333187103271,
+            -0.9766666889190674,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4766666889190674,
+            -0.9766666889190674,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4766666889190674,
+            -0.8790000081062317,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4766666889190674,
+            -0.7813333868980408,
+            0.8166667222976685
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4766666889190674,
+            -0.6836666464805603,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4766666889190674,
+            -0.5860000252723694,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4766666889190674,
+            -0.4883333444595337,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4766666889190674,
+            -0.390666663646698,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4766666889190674,
+            -0.2930000126361847,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4766666889190674,
+            -0.195333331823349,
+            0.8166667222976685
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4766666889190674,
+            -0.09766669571399689,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4766666889190674,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4278333187103271,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.3790000677108765,
+            0.0,
+            0.8166667222976685
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.3301665782928467,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.281333327293396,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.2325000762939453,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.183666706085205,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.1348333358764648,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.0859999656677246,
+            0.0,
+            0.8166667222976685
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.037166714668274,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.9883333444595337,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.9883333444595337,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.8895000219345093,
+            0.0,
+            0.856249988079071
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7906665802001953,
+            0.0,
+            0.8958333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6918333768844604,
+            0.0,
+            0.9354166388511658
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.593000054359436,
+            0.0,
+            0.9750000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.49416670203208923,
+            0.0,
+            1.0145833492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.39533329010009766,
+            0.0,
+            1.0541666746139526
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.29649996757507324,
+            0.0,
+            1.09375
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.197666734457016,
+            0.0,
+            1.1333333253860474
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0988333523273468,
+            0.0,
+            1.1729166507720947
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            0.0,
+            1.212499976158142
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.0988333523273468,
+            0.0,
+            1.2520833015441895
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.197666734457016,
+            0.0,
+            1.2916667461395264
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.29649996757507324,
+            0.0,
+            1.3312499523162842
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.39533329010009766,
+            0.0,
+            1.3708332777023315
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.49416670203208923,
+            0.0,
+            1.410416603088379
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.593000054359436,
+            0.0,
+            1.4500000476837158
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6918333768844604,
+            0.0,
+            1.4895833730697632
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7906665802001953,
+            0.0,
+            1.5291666984558105
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.8895000219345093,
+            0.0,
+            1.568750023841858
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.9883333444595337,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.037166714668274,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.0859999656677246,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.1348333358764648,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.183666706085205,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.2325000762939453,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.281333327293396,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.3301665782928467,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.3790000677108765,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4278333187103271,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4766666889190674,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4766666889190674,
+            0.09766669571399689,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4766666889190674,
+            0.195333331823349,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4766666889190674,
+            0.2930000126361847,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4766666889190674,
+            0.390666663646698,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4766666889190674,
+            0.4883333444595337,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4766666889190674,
+            0.5860000252723694,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4766666889190674,
+            0.6836666464805603,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4766666889190674,
+            0.7813333868980408,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4766666889190674,
+            0.8790000081062317,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4766666889190674,
+            0.9766666889190674,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4278333187103271,
+            0.9766666889190674,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.3790000677108765,
+            0.9766666889190674,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.3301665782928467,
+            0.9766666889190674,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.281333327293396,
+            0.9766666889190674,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.2325000762939453,
+            0.9766666889190674,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.183666706085205,
+            0.9766666889190674,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.1348333358764648,
+            0.9766666889190674,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.0859999656677246,
+            0.9766666889190674,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.037166714668274,
+            0.9766666889190674,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.9883333444595337,
+            0.9766666889190674,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.9883333444595337,
+            0.9766666889190674,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.8895000219345093,
+            0.9766666889190674,
+            1.6479166746139526
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.7906665802001953,
+            0.9766666889190674,
+            1.6875
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6918333768844604,
+            0.9766666889190674,
+            1.727083444595337
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.593000054359436,
+            0.9766666889190674,
+            1.7666667699813843
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.49416670203208923,
+            0.9766666889190674,
+            1.806249976158142
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.39533329010009766,
+            0.9766666889190674,
+            1.8458333015441895
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.29649996757507324,
+            0.9766666889190674,
+            1.8854167461395264
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.197666734457016,
+            0.9766666889190674,
+            1.9249999523162842
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.0988333523273468,
+            0.9766666889190674,
+            1.964583396911621
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            0.9766666889190674,
+            2.004166603088379
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0988333523273468,
+            0.9766666889190674,
+            2.043750047683716
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.197666734457016,
+            0.9766666889190674,
+            2.0833334922790527
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.29649996757507324,
+            0.9766666889190674,
+            2.1229166984558105
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.39533329010009766,
+            0.9766666889190674,
+            2.1625001430511475
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.49416670203208923,
+            0.9766666889190674,
+            2.2020833492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.593000054359436,
+            0.9766666889190674,
+            2.241666793823242
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6918333768844604,
+            0.9766666889190674,
+            2.281250238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.7906665802001953,
+            0.9766666889190674,
+            2.320833444595337
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.8895000219345093,
+            0.9766666889190674,
+            2.3604166507720947
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.9883333444595337,
+            0.9766666889190674,
+            2.4000000953674316
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            2.05,
+            0.9766666666666668,
+            2.4
+          ],
+          "bodyScale": 0.25
+        }
+      ],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 25,
+      "model": "Assets/TripoModels/Corrected/Meshes/P18_高身坡道屋模型.fbx",
+      "validationModelScale": 1,
+      "usage": "1-08 乙",
+      "notes": "沿用大模型原尺寸。内部上升 2.40 m。与低矮模型为独立比例版本。",
+      "source": "",
+      "keepAppearance": false,
+      "size": [
+        4.0,
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "width": 1.31,
+      "entryHeight": 0.6,
+      "exitHeight": 0.6,
+      "rise": 2.4,
+      "slopeDegrees": 18.91724595719932,
+      "gripSpan": 2.4,
+      "id": "P19",
+      "name": "可搬诊室剖面模型",
+      "sourcePages": {
+        "props": 20
+      },
+      "action": "rebuilt",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [
+        {
+          "position": [
+            -2.55,
+            -1.31,
+            0.025
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.1549999713897705,
+            -1.309999942779541,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.0394999980926514,
+            -1.309999942779541,
+            0.06458334624767303
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.9239999651908875,
+            -1.309999942779541,
+            0.10416668653488159
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.8085000514984131,
+            -1.309999942779541,
+            0.14374998211860657
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6929999589920044,
+            -1.309999942779541,
+            0.18333332240581512
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5774999856948853,
+            -1.309999942779541,
+            0.22291666269302368
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4619999825954437,
+            -1.309999942779541,
+            0.26250001788139343
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3464999198913574,
+            -1.309999942779541,
+            0.3020833730697632
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.23100006580352783,
+            -1.309999942779541,
+            0.34166663885116577
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.11549997329711914,
+            -1.309999942779541,
+            0.38124996423721313
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            -1.309999942779541,
+            0.4208333194255829
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.11549997329711914,
+            -1.309999942779541,
+            0.46041667461395264
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.23100006580352783,
+            -1.309999942779541,
+            0.5
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3464999198913574,
+            -1.309999942779541,
+            0.5395833253860474
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4619999825954437,
+            -1.309999942779541,
+            0.5791666507720947
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5774999856948853,
+            -1.309999942779541,
+            0.6187500357627869
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6929999589920044,
+            -1.309999942779541,
+            0.6583333611488342
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.8085000514984131,
+            -1.309999942779541,
+            0.6979166865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.9239999651908875,
+            -1.309999942779541,
+            0.7374999523162842
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.0394999980926514,
+            -1.309999942779541,
+            0.7770833373069763
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.1549999713897705,
+            -1.309999942779541,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.2204999923706055,
+            -1.309999942779541,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.2859998941421509,
+            -1.309999942779541,
+            0.8166667222976685
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.3515000343322754,
+            -1.309999942779541,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4169999361038208,
+            -1.309999942779541,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4824999570846558,
+            -1.309999942779541,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.5479998588562012,
+            -1.309999942779541,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.6134999990463257,
+            -1.309999942779541,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.678999900817871,
+            -1.309999942779541,
+            0.8166667222976685
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.744499921798706,
+            -1.309999942779541,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.809999942779541,
+            -1.309999942779541,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.809999942779541,
+            -1.178999900817871,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.809999942779541,
+            -1.0479999780654907,
+            0.8166667222976685
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.809999942779541,
+            -0.9169999361038208,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.809999942779541,
+            -0.7860000133514404,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.809999942779541,
+            -0.6549999713897705,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.809999942779541,
+            -0.5239999294281006,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.809999942779541,
+            -0.3930000066757202,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.809999942779541,
+            -0.2619999647140503,
+            0.8166667222976685
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.809999942779541,
+            -0.13100002706050873,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.809999942779541,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.744499921798706,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.678999900817871,
+            0.0,
+            0.8166667222976685
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.6134999990463257,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.5479998588562012,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4824999570846558,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.4169999361038208,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.3515000343322754,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.2859998941421509,
+            0.0,
+            0.8166667222976685
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.2204999923706055,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.1549999713897705,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.1549999713897705,
+            0.0,
+            0.8166666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.0394999980926514,
+            0.0,
+            0.856249988079071
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.9239999651908875,
+            0.0,
+            0.8958333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.8085000514984131,
+            0.0,
+            0.9354166388511658
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6929999589920044,
+            0.0,
+            0.9750000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5774999856948853,
+            0.0,
+            1.0145833492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4619999825954437,
+            0.0,
+            1.0541666746139526
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3464999198913574,
+            0.0,
+            1.09375
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.23100006580352783,
+            0.0,
+            1.1333333253860474
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.11549997329711914,
+            0.0,
+            1.1729166507720947
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            0.0,
+            1.212499976158142
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.11549997329711914,
+            0.0,
+            1.2520833015441895
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.23100006580352783,
+            0.0,
+            1.2916667461395264
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3464999198913574,
+            0.0,
+            1.3312499523162842
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4619999825954437,
+            0.0,
+            1.3708332777023315
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5774999856948853,
+            0.0,
+            1.410416603088379
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6929999589920044,
+            0.0,
+            1.4500000476837158
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.8085000514984131,
+            0.0,
+            1.4895833730697632
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.9239999651908875,
+            0.0,
+            1.5291666984558105
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.0394999980926514,
+            0.0,
+            1.568750023841858
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.1549999713897705,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.2204999923706055,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.2859998941421509,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.3515000343322754,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4169999361038208,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4824999570846558,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.5479998588562012,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.6134999990463257,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.678999900817871,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.744499921798706,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.809999942779541,
+            0.0,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.809999942779541,
+            0.13100002706050873,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.809999942779541,
+            0.2619999647140503,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.809999942779541,
+            0.3930000066757202,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.809999942779541,
+            0.5239999294281006,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.809999942779541,
+            0.6549999713897705,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.809999942779541,
+            0.7860000133514404,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.809999942779541,
+            0.9169999361038208,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.809999942779541,
+            1.0479999780654907,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.809999942779541,
+            1.178999900817871,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.809999942779541,
+            1.309999942779541,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.744499921798706,
+            1.309999942779541,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.678999900817871,
+            1.309999942779541,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.6134999990463257,
+            1.309999942779541,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.5479998588562012,
+            1.309999942779541,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4824999570846558,
+            1.309999942779541,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.4169999361038208,
+            1.309999942779541,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.3515000343322754,
+            1.309999942779541,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.2859998941421509,
+            1.309999942779541,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.2204999923706055,
+            1.309999942779541,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.1549999713897705,
+            1.309999942779541,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.1549999713897705,
+            1.309999942779541,
+            1.6083333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -1.0394999980926514,
+            1.309999942779541,
+            1.6479166746139526
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.9239999651908875,
+            1.309999942779541,
+            1.6875
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.8085000514984131,
+            1.309999942779541,
+            1.727083444595337
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.6929999589920044,
+            1.309999942779541,
+            1.7666667699813843
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.5774999856948853,
+            1.309999942779541,
+            1.806249976158142
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.4619999825954437,
+            1.309999942779541,
+            1.8458333015441895
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3464999198913574,
+            1.309999942779541,
+            1.8854167461395264
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.23100006580352783,
+            1.309999942779541,
+            1.9249999523162842
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.11549997329711914,
+            1.309999942779541,
+            1.964583396911621
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            1.309999942779541,
+            2.004166603088379
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.11549997329711914,
+            1.309999942779541,
+            2.043750047683716
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.23100006580352783,
+            1.309999942779541,
+            2.0833334922790527
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3464999198913574,
+            1.309999942779541,
+            2.1229166984558105
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.4619999825954437,
+            1.309999942779541,
+            2.1625001430511475
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.5774999856948853,
+            1.309999942779541,
+            2.2020833492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.6929999589920044,
+            1.309999942779541,
+            2.241666793823242
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.8085000514984131,
+            1.309999942779541,
+            2.281250238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.9239999651908875,
+            1.309999942779541,
+            2.320833444595337
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.0394999980926514,
+            1.309999942779541,
+            2.3604166507720947
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            1.1549999713897705,
+            1.309999942779541,
+            2.4000000953674316
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            2.55,
+            1.3100000000000003,
+            2.4
+          ],
+          "bodyScale": 0.25
+        }
+      ],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 26,
+      "model": "Assets/TripoModels/Corrected/Meshes/P19_可搬诊室剖面模型.fbx",
+      "validationModelScale": 1,
+      "usage": "1-06、1-09",
+      "notes": "1-06 另设 4.8×3.8×3.4 m 变体。图中表现可搬模型整体，室内家具复用后续家具模型。",
+      "source": "Assets/TripoModels/936f5e24-e940-4861-9526-b26bfc5b3512/936f5e24-e940-4861-9526-b26bfc5b3512.fbx",
+      "keepAppearance": false,
+      "size": [
+        5,
+        4,
+        3.4
+      ]
+    },
+    {
+      "width": 0.2333333333333333,
+      "entryHeight": 0.14,
+      "exitHeight": 0.125,
+      "rise": 0.6,
+      "slopeDegrees": 21.630886836517924,
+      "id": "P20",
+      "name": "色膜坡道屋与嵌镜",
+      "sourcePages": {
+        "props": 21
+      },
+      "action": "rebuilt",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [
+        {
+          "position": [
+            -0.55,
+            -0.23333333333333334,
+            0.025
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.24166665971279144,
+            -0.23333333432674408,
+            0.02500000037252903
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.2174999862909317,
+            -0.23333333432674408,
+            0.03458333760499954
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.19333331286907196,
+            -0.23333333432674408,
+            0.04416666924953461
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.1691666692495346,
+            -0.23333333432674408,
+            0.053749993443489075
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.14499999582767487,
+            -0.23333333432674408,
+            0.06333333253860474
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.12083332240581512,
+            -0.23333333432674408,
+            0.0729166716337204
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.09666665643453598,
+            -0.23333331942558289,
+            0.08250000327825546
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.07249998301267624,
+            -0.23333331942558289,
+            0.09208333492279053
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.048333339393138885,
+            -0.23333331942558289,
+            0.10166666656732559
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.024166665971279144,
+            -0.23333331942558289,
+            0.11124999821186066
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            -0.23333333432674408,
+            0.12083333730697632
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.024166665971279144,
+            -0.23333331942558289,
+            0.13041667640209198
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.048333339393138885,
+            -0.23333331942558289,
+            0.14000001549720764
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.07249998301267624,
+            -0.23333331942558289,
+            0.1495833396911621
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.09666665643453598,
+            -0.23333331942558289,
+            0.15916666388511658
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.12083332240581512,
+            -0.23333333432674408,
+            0.16874998807907104
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.14499999582767487,
+            -0.23333333432674408,
+            0.1783333271741867
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.1691666692495346,
+            -0.23333333432674408,
+            0.18791666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.19333331286907196,
+            -0.23333333432674408,
+            0.19749999046325684
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.2174999862909317,
+            -0.23333333432674408,
+            0.2070833295583725
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.24166665971279144,
+            -0.23333333432674408,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.25333333015441895,
+            -0.23333333432674408,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.26499998569488525,
+            -0.23333333432674408,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.27666664123535156,
+            -0.23333331942558289,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.28833329677581787,
+            -0.23333331942558289,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.29999998211860657,
+            -0.23333333432674408,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.31166666746139526,
+            -0.23333331942558289,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3233333230018616,
+            -0.23333331942558289,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3349999785423279,
+            -0.23333333432674408,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3466666638851166,
+            -0.23333333432674408,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3583333194255829,
+            -0.23333333432674408,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3583333194255829,
+            -0.20999999344348907,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3583333194255829,
+            -0.18666666746139526,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3583333492279053,
+            -0.16333332657814026,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3583333194255829,
+            -0.14000000059604645,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3583333194255829,
+            -0.11666666716337204,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3583333194255829,
+            -0.09333332628011703,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3583333492279053,
+            -0.07000000029802322,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3583333194255829,
+            -0.04666666314005852,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3583333194255829,
+            -0.023333339020609856,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3583333194255829,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3466666638851166,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3349999785423279,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.3233333230018616,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.31166666746139526,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.29999998211860657,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.28833329677581787,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.27666664123535156,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.26499998569488525,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.25333333015441895,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.24166665971279144,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.24166665971279144,
+            0.0,
+            0.21666666865348816
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.2174999862909317,
+            0.0,
+            0.22625000774860382
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.19333331286907196,
+            0.0,
+            0.2358333319425583
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.1691666692495346,
+            0.0,
+            0.24541665613651276
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.14499999582767487,
+            0.0,
+            0.2549999952316284
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.12083332240581512,
+            0.0,
+            0.2645833194255829
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.09666665643453598,
+            0.0,
+            0.27416667342185974
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.07249998301267624,
+            0.0,
+            0.2837499976158142
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.048333339393138885,
+            0.0,
+            0.29333335161209106
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.024166665971279144,
+            0.0,
+            0.30291664600372314
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            0.0,
+            0.3125
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.024166665971279144,
+            0.0,
+            0.32208335399627686
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.048333339393138885,
+            0.0,
+            0.3316666781902313
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.07249998301267624,
+            0.0,
+            0.3412500023841858
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.09666665643453598,
+            0.0,
+            0.35083332657814026
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.12083332240581512,
+            0.0,
+            0.3604166805744171
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.14499999582767487,
+            0.0,
+            0.3700000047683716
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.1691666692495346,
+            0.0,
+            0.37958332896232605
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.19333331286907196,
+            0.0,
+            0.3891666531562805
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.2174999862909317,
+            0.0,
+            0.398749977350235
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.24166665971279144,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.25333333015441895,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.26499998569488525,
+            0.0,
+            0.40833336114883423
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.27666664123535156,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.28833329677581787,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.29999998211860657,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.31166666746139526,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3233333230018616,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3349999785423279,
+            0.0,
+            0.40833336114883423
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3466666638851166,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3583333194255829,
+            0.0,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3583333194255829,
+            0.023333339020609856,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3583333194255829,
+            0.04666666314005852,
+            0.40833336114883423
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3583333492279053,
+            0.07000000029802322,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3583333194255829,
+            0.09333332628011703,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3583333194255829,
+            0.11666666716337204,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3583333194255829,
+            0.14000000059604645,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3583333492279053,
+            0.16333332657814026,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3583333194255829,
+            0.18666666746139526,
+            0.40833336114883423
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3583333194255829,
+            0.20999999344348907,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3583333194255829,
+            0.23333333432674408,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3466666638851166,
+            0.23333333432674408,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3349999785423279,
+            0.23333333432674408,
+            0.40833336114883423
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.3233333230018616,
+            0.23333331942558289,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.31166666746139526,
+            0.23333331942558289,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.29999998211860657,
+            0.23333333432674408,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.28833329677581787,
+            0.23333331942558289,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.27666664123535156,
+            0.23333331942558289,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.26499998569488525,
+            0.23333333432674408,
+            0.40833336114883423
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.25333333015441895,
+            0.23333333432674408,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.24166665971279144,
+            0.23333333432674408,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.24166665971279144,
+            0.23333333432674408,
+            0.40833333134651184
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.2174999862909317,
+            0.23333333432674408,
+            0.4179166555404663
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.19333331286907196,
+            0.23333333432674408,
+            0.42750000953674316
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.1691666692495346,
+            0.23333333432674408,
+            0.43708330392837524
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.14499999582767487,
+            0.23333333432674408,
+            0.4466666877269745
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.12083332240581512,
+            0.23333333432674408,
+            0.45625001192092896
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.09666665643453598,
+            0.23333331942558289,
+            0.4658333361148834
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.07249998301267624,
+            0.23333331942558289,
+            0.4754166603088379
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.048333339393138885,
+            0.23333331942558289,
+            0.48500001430511475
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            -0.024166665971279144,
+            0.23333331942558289,
+            0.4945833683013916
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.0,
+            0.23333333432674408,
+            0.5041666626930237
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.024166665971279144,
+            0.23333331942558289,
+            0.5137500166893005
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.048333339393138885,
+            0.23333331942558289,
+            0.5233333110809326
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.07249998301267624,
+            0.23333331942558289,
+            0.5329166650772095
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.09666665643453598,
+            0.23333331942558289,
+            0.5425000190734863
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.12083332240581512,
+            0.23333333432674408,
+            0.5520833730697632
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.14499999582767487,
+            0.23333333432674408,
+            0.5616666674613953
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.1691666692495346,
+            0.23333333432674408,
+            0.5712500214576721
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.19333331286907196,
+            0.23333333432674408,
+            0.580833375453949
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.2174999862909317,
+            0.23333333432674408,
+            0.590416669845581
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.24166665971279144,
+            0.23333333432674408,
+            0.6000000238418579
+          ],
+          "bodyScale": 0.25
+        },
+        {
+          "position": [
+            0.55,
+            0.23333333333333328,
+            0.6
+          ],
+          "bodyScale": 0.25
+        }
+      ],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 29,
+      "model": "Assets/TripoModels/Corrected/Meshes/P20_色膜坡道屋与嵌镜.fbx",
+      "validationModelScale": 4,
+      "usage": "5-01、5-07、5-09",
+      "notes": "四倍后 4×3×3 m。嵌镜版用于 5-07、5-09，5-01 用同基型的普通背板变体。",
+      "source": "Assets/TripoModels/1cac3fb6-919a-445e-a00f-fd7b341b3384/1cac3fb6-919a-445e-a00f-fd7b341b3384.fbx",
+      "keepAppearance": false,
+      "size": [
+        1.0,
+        0.75,
+        0.75
+      ]
+    },
+    {
+      "id": "P21",
+      "name": "输出与归还托盘",
+      "sourcePages": {
+        "props": 22
+      },
+      "action": "retained and corrected",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 5,
+      "model": "Assets/TripoModels/Corrected/Meshes/P21_输出与归还托盘.fbx",
+      "validationModelScale": 1,
+      "usage": "画框取物、初始诊室、换关区",
+      "notes": "建议尺寸，按输出物件扩展。同一托盘可改变颜色和摆放台面。",
+      "source": "Assets/TripoModels/de50c227-68b3-489e-8cc6-bb9d0545273e/de50c227-68b3-489e-8cc6-bb9d0545273e.fbx",
+      "keepAppearance": true,
+      "size": [
+        0.6,
+        0.4,
+        0.045
+      ]
+    },
+    {
+      "id": "P22",
+      "name": "交互取物画框",
+      "sourcePages": {
+        "props": 23
+      },
+      "action": "retained and corrected",
+      "reason": "monolithic source cannot provide separate mechanism parts or reliable open passages",
+      "route": [],
+      "sourceUnits": "metres",
+      "blenderFront": "-Y",
+      "parts": 7,
+      "model": "Assets/TripoModels/Corrected/Meshes/P22_交互取物画框.fbx",
+      "validationModelScale": 1,
+      "usage": "全局画框取物交互",
+      "notes": "建议尺寸。画面与输出物件为独立资产，框体设交互区域与托盘落位点。",
+      "source": "Assets/TripoModels/dcb2cba5-843b-45a4-9abe-35d0a54a97ef/dcb2cba5-843b-45a4-9abe-35d0a54a97ef.fbx",
+      "keepAppearance": true,
+      "size": [
+        1,
+        0.08,
+        0.8
+      ]
+    },
+    {
+      "id": "P23",
+      "name": "普通装饰画框",
+      "usage": "初始诊室、候诊区及普通室内墙面",
+      "notes": "建议尺寸。图案用独立材质替换，多张画共用一套框。",
+      "source": "Assets/TripoModels/model.glb",
+      "keepAppearance": true,
+      "size": [
+        0.8,
+        0.035,
+        0.6
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P24",
+      "name": "通用操作握把",
+      "usage": "镜架、滑舱、灰桥回拉、遮光板",
+      "notes": "建议尺寸。保留独立网格，按对象局部坐标安装。0.2 m 与 1.0 m 为安装高度。",
+      "source": "Assets/TripoModels/model 1.glb",
+      "keepAppearance": true,
+      "size": [
+        0.6,
+        0.09,
+        0.08
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P25",
+      "name": "诊室办公桌",
+      "usage": "C-00、C-50",
+      "notes": "建议尺寸。收音机、纸巾盒与桌垫独立摆放。",
+      "source": "Assets/TripoModels/model 2.glb",
+      "keepAppearance": true,
+      "size": [
+        1.5,
+        0.75,
+        0.75
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P26",
+      "name": "诊室办公椅",
+      "usage": "C-00、C-50 办公桌后",
+      "notes": "建议尺寸。使用苔绿织物，造型比访客扶手椅轻巧。",
+      "source": "Assets/TripoModels/model 3.glb",
+      "keepAppearance": true,
+      "size": [
+        0.52,
+        0.55,
+        0.86
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P27",
+      "name": "访客扶手椅",
+      "usage": "C-00、C-50、候诊区",
+      "notes": "建议尺寸。默认鲑粉色，青绿版本共用模型。",
+      "source": "Assets/TripoModels/model 4.glb",
+      "keepAppearance": true,
+      "size": [
+        0.78,
+        0.82,
+        0.84
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P28",
+      "name": "双人等候沙发",
+      "usage": "候诊画廊与普通休息区",
+      "notes": "建议尺寸。两人沙发保持与单椅相同的材质和木边语言。",
+      "source": "Assets/TripoModels/model 5.glb",
+      "keepAppearance": true,
+      "size": [
+        1.55,
+        0.75,
+        0.82
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P29",
+      "name": "候诊软垫长凳",
+      "usage": "镜廊与普通候诊墙边",
+      "notes": "建议尺寸。与可通行灰色长凳分别建模。",
+      "source": "Assets/TripoModels/model 6.glb",
+      "keepAppearance": true,
+      "size": [
+        1.5,
+        0.45,
+        0.45
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P30",
+      "name": "边几与收音机矮台",
+      "usage": "C-00、C-50 及各换关连接区",
+      "notes": "建议尺寸。收音机单独摆放，台面根据视线调整到可交互高度。",
+      "source": "Assets/TripoModels/model 7.glb",
+      "keepAppearance": true,
+      "size": [
+        0.5,
+        0.45,
+        0.5
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P31",
+      "name": "诊疗用品矮柜",
+      "usage": "诊室陈设与 4-01 玻璃后的诊疗区",
+      "notes": "建议尺寸。柜上书册、纸巾盒与花瓶单独建模。",
+      "source": "Assets/TripoModels/model 8.glb",
+      "keepAppearance": true,
+      "size": [
+        1.2,
+        0.45,
+        0.8
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P32",
+      "name": "样品展示台座",
+      "usage": "比例样品室、综合展开庭",
+      "notes": "建议尺寸。可随展示物尺寸派生，主体几何共用。",
+      "source": "Assets/TripoModels/model 9.glb",
+      "keepAppearance": true,
+      "size": [
+        0.9,
+        0.7,
+        0.75
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P33",
+      "name": "诊疗躺椅",
+      "usage": "4-01 旁侧诊疗区",
+      "notes": "建议尺寸。靠背轴心单独设置，头枕作为可分离子网格。",
+      "source": "Assets/TripoModels/model 10.glb",
+      "keepAppearance": true,
+      "size": [
+        0.72,
+        1.85,
+        0.8
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P34",
+      "name": "诊室台灯",
+      "usage": "C-00、C-50 桌边",
+      "notes": "建议尺寸。发光面独立材质，实际照明另配灯光组件。",
+      "source": "Assets/TripoModels/model 11.glb",
+      "keepAppearance": true,
+      "size": [
+        0.25,
+        0.25,
+        0.42
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P35",
+      "name": "等候区落地灯",
+      "usage": "2-02 及普通候诊区",
+      "notes": "建议尺寸，灯罩与台灯共用材质。",
+      "source": "Assets/TripoModels/model 12.glb",
+      "keepAppearance": true,
+      "size": [
+        0.36,
+        0.36,
+        1.55
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P36",
+      "name": "矩形顶灯灯具",
+      "usage": "诊室、连通空间与各章室内",
+      "notes": "建议尺寸。只含灯具，墙顶安装结构随建筑处理。",
+      "source": "Assets/TripoModels/model 13.glb",
+      "keepAppearance": true,
+      "size": [
+        1.2,
+        0.6,
+        0.06
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P37",
+      "name": "室内阔叶盆栽",
+      "usage": "诊室与候诊连接区",
+      "notes": "建议尺寸。盆与植物分件，枝叶用重复叶片资产组成。",
+      "source": "Assets/TripoModels/model 14.glb",
+      "keepAppearance": true,
+      "size": [
+        0.65,
+        0.65,
+        1.25
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P38",
+      "name": "装饰花瓶",
+      "usage": "2-02 边台及普通陈列区",
+      "notes": "建议尺寸。花瓶为空，保持独立可摆放物件。",
+      "source": "Assets/TripoModels/model 15.glb",
+      "keepAppearance": true,
+      "size": [
+        0.16,
+        0.16,
+        0.28
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P39",
+      "name": "纸巾盒",
+      "usage": "C-00、C-50 桌面",
+      "notes": "建议尺寸。盒体与纸巾分网格，纸张使用双面材质。",
+      "source": "Assets/TripoModels/model 16.glb",
+      "keepAppearance": true,
+      "size": [
+        0.22,
+        0.12,
+        0.1
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P40",
+      "name": "办公桌垫",
+      "usage": "C-00、C-50 桌面",
+      "notes": "建议尺寸。边缘轻微倒角，颜色采用灰绿。",
+      "source": "Assets/TripoModels/model 17.glb",
+      "keepAppearance": true,
+      "size": [
+        0.6,
+        0.4,
+        0.004
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P41",
+      "name": "书册与病历本组合",
+      "usage": "诊疗矮柜及候诊边台",
+      "notes": "建议尺寸。两册可拆分重复摆放，封面图案用材质处理。",
+      "source": "Assets/TripoModels/model 18.glb",
+      "keepAppearance": true,
+      "size": [
+        0.25,
+        0.18,
+        0.06
+      ],
+      "action": "retained and corrected",
+      "route": []
+    },
+    {
+      "id": "P42",
+      "name": "矩形软地毯",
+      "usage": "2-02 及普通候诊休息区",
+      "notes": "建议尺寸。同网格可派生青绿、鲑粉和灰色材质版本。",
+      "source": "Assets/TripoModels/model 19.glb",
+      "keepAppearance": true,
+      "size": [
+        2.0,
+        1.4,
+        0.008
+      ],
+      "action": "retained and corrected",
+      "route": []
+    }
+  ]
+}
